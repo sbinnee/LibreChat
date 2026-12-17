@@ -17,7 +17,7 @@ endpoints:
   all:
     titleConvo: true
     titleEndpoint: "OpenRouter"
-    titleModel: "deepseek/deepseek-v4.1-flash-1017"
+    titleModel: "deepseek/deepseek-v4.1-flash-1214"
   custom:
     - name: "OpenRouter"
       # For `apiKey` and `baseURL`, you can use environment variables that you define.
@@ -25,7 +25,7 @@ endpoints:
       apiKey: "${OPENROUTER_KEY}" # NOT OPENROUTER_API_KEY
       baseURL: "https://openrouter.ai/api/v1"
       models:
-        default: ["google/gemini-3.8-flash"]
+        default: ["deepseek/deepseek-v4.1-flash-1214"]
         fetch: true
       titleConvo: true
       titleModel: "google/gemini-3.8-flash"
@@ -58,23 +58,20 @@ modelSpecs:
     - name: "openrouter/gemini-3.8-flash"
       label: "Gemini-3.8-Flash"
       default: false
-      iconURL: "google"
       preset:
         endpoint: "OpenRouter"
         model: "google/gemini-3.8-flash"
         modelLabel: "Gemini"
-    - name: "openrouter/deepseek-v4.1-flash-1017"
+    - name: "openrouter/deepseek-v4.1-flash-1214"
       label: "DeepSeek V4.1 Flash"
       default: true
-      iconURL: "https://upload.wikimedia.org/wikipedia/commons/b/ba/Deepseek-logo-icon.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original"
       preset:
         endpoint: "OpenRouter"
-        model: "deepseek/deepseek-v4.1-flash-1017"
+        model: "deepseek/deepseek-v4.1-flash-1214"
         modelLabel: "Deepseek"
     - name: "openrouter/mistral-large-4-0"
       label: "Mistral Large 4"
       default: false
-      iconURL: "Mistral"
       preset:
         endpoint: "OpenRouter"
         model: "mistralai/mistral-large-4-0"

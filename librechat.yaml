@@ -55,13 +55,6 @@ modelSpecs:
     # OpenRouter
     # Set `preset.modelLabel` to change model names in the UI. Otherwise, it
     # will appear as "OpenRouter".
-    - name: "openrouter/gemini-3.8-flash"
-      label: "Gemini-3.8-Flash"
-      default: false
-      preset:
-        endpoint: "OpenRouter"
-        model: "google/gemini-3.8-flash"
-        modelLabel: "Gemini"
     - name: "openrouter/deepseek-v4.1-flash-1214"
       label: "DeepSeek V4.1 Flash"
       default: true
@@ -69,12 +62,26 @@ modelSpecs:
         endpoint: "OpenRouter"
         model: "deepseek/deepseek-v4.1-flash-1214"
         modelLabel: "Deepseek"
-    - name: "openrouter/mistral-large-4-0"
-      label: "Mistral Large 4"
+    - name: "openrouter/gemini-3.8-flash"
+      label: "Gemini-3.8-Flash"
       default: false
       preset:
         endpoint: "OpenRouter"
-        model: "mistralai/mistral-large-4-0"
+        model: "google/gemini-3.8-flash"
+        modelLabel: "Gemini"
+    - name: "openrouter/mistral-5-flash"
+      label: "Mistral 5 Flash"
+      default: false
+      preset:
+        endpoint: "OpenRouter"
+        model: "mistralai/mistral-5-flash"
+        modelLabel: "Mistral"
+    - name: "openrouter/mistral-5-nano"
+      label: "Mistral 5 Nano"
+      default: false
+      preset:
+        endpoint: "OpenRouter"
+        model: "mistralai/mistral-5-nano"
         modelLabel: "Mistral"
     # Out of credits; disabled.
     # - name: "anthropic/claude-sonnet-4-6"
